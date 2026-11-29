@@ -1,3 +1,5 @@
+![Zombie City Banner](zombie-city-banner.png)
+
 🧟 ZOMBIE CITY: THE LAST SURVIVOR
 
 A graphical zombie survival game developed using Python and Tkinter.
